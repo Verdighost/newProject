@@ -38,5 +38,14 @@ public class DevelopmentProject extends JFrame {
 		setContentPane(contentPane);
 
 	}
+//-------------------HELPER METHODS---------------------;
+
+	public static void addRecord(){
+
+	}
+
+	public static void loadRecord(){
+		
+	}
 
 }
