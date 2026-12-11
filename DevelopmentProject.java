@@ -35,13 +35,24 @@ public class DevelopmentProject extends JFrame {
 		setContentPane(contentPane);
 
 	}
+
+	txtTextField1 = new JTextField();
+	txtTextField1.setEditable(true);
+	txtTextField1.setBounds(, 0, 110, 110);
+	txtTextField1Field1.setText("Testing testing 123");
+
+
 //-------------------HELPER METHODS---------------------;
+
+	public static void loadRecord(){
+		
+	}
 
 	public static void addRecord(){
 
 	}
 
-	public static void loadRecord(){
+	public static void displayRecord(){
 		
 	}
 
