@@ -34,13 +34,12 @@ public class DevelopmentProject extends JFrame {
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(contentPane);
 
-	}
-
 	txtTextField1 = new JTextField();
 	txtTextField1.setEditable(true);
-	txtTextField1.setBounds(, 0, 110, 110);
+	txtTextField1.setBounds(0, 0, 10, 10);
 	txtTextField1Field1.setText("Testing testing 123");
 
+	}
 
 //-------------------HELPER METHODS---------------------;
 
@@ -54,6 +53,8 @@ public class DevelopmentProject extends JFrame {
 
 	public static void displayRecord(){
 		
+		int total = 0;
+		double average = 0.0;
 	}
 
 }
