@@ -15,9 +15,6 @@ public interface User {
         return "";
     }
 
-    default String getHash() {
-        return "";
-    }
 
 
 }
