@@ -15,6 +15,8 @@ public interface User {
         return "";
     }
 
-
+    default String getPassword(){
+        return "";
+    }
 
 }

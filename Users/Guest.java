@@ -2,9 +2,11 @@ package Users;
 
 public class Guest implements User{
     private String email;
+    private String password;
 
-    public Guest(String email) {
+    public Guest(String email, String password) {
         this.email = email;
+        this.password = password;
     }
 
     @Override
@@ -15,5 +17,10 @@ public class Guest implements User{
     @Override
     public String getEmail() {
         return email;
+    }
+
+    @Override
+    public String getPassword() {
+        return password;
     }
 }

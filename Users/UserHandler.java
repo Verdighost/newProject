@@ -6,16 +6,40 @@ import CSV.CSVReader;
 
 public class UserHandler {
     private String filePath = "C:/Users/Hovan Y/SDLC/newProject/Users/Users.csv";
-    private CSVReader validUsers;
-    private ArrayList<ArrayList<String>> CSV;
     private ArrayList<User> users;
 
     public UserHandler() {
-        validUsers = new CSVReader(filePath);
-        CSV = validUsers.getCSV();
-        for(ArrayList<String> row : CSV) {
-            
+        CSVReader validUsers = new CSVReader(filePath);
+        ArrayList<ArrayList<String>> CSV = validUsers.getCSV();
+        setUsers(CSV);
+    }
+ 
+    public void setUsers(ArrayList<ArrayList<String>> CSV) {
+        try {
+            for(ArrayList<String> row : CSV) {
+                String email = row.get(0);
+                String password = row.get(1);
+                String type = row.get(2);
+                switch (type){
+                    case "Type" -> {}
+                    case "Coach" -> users.add(new Coach(email, password));
+                    case "Student" -> users.add(new Student(email, password));
+                    case "Guest" -> users.add(new Guest(email, password));
+                    default -> {
+                        System.out.println(type + " is an invalid type");
+                    }
+                }
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
         }
     }
-    
+
+    public void login() {
+
+    }
+
+    public void signup() {
+
+    }
 }

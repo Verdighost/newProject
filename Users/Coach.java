@@ -2,9 +2,11 @@ package Users;
 
 public class Coach implements User{
     private String email;
+    private String password;
 
-    public Coach(String email) {
+    public Coach(String email, String password) {
         this.email = email;
+        this.password = password;
     }
 
     @Override
@@ -15,5 +17,10 @@ public class Coach implements User{
     @Override
     public String getEmail() {
         return email;
+    }
+
+    @Override
+    public String getPassword() {
+        return password;
     }
 }

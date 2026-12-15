@@ -8,7 +8,7 @@ import java.util.ArrayList;
 
 public class CSVReader {
     private final Path path;
-    private final ArrayList<ArrayList<String>> CSV = new ArrayList<>();
+    private ArrayList<ArrayList<String>> CSV;
 
     public CSVReader(String filePath) {
         this.path = Path.of(filePath);
@@ -16,6 +16,7 @@ public class CSVReader {
     }
 
     public void readFile() {
+        CSV = new ArrayList<>();
         try (BufferedReader br = Files.newBufferedReader(path)){
             String line;
             while ((line = br.readLine()) != null){
