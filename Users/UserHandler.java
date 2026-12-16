@@ -10,8 +10,8 @@ public class UserHandler {
 
     public UserHandler() {
         CSVReader validUsers = new CSVReader(filePath);
-        ArrayList<ArrayList<String>> CSV = validUsers.getCSV();
-        setUsers(CSV);
+        users = new ArrayList<>();
+        setUsers(validUsers.getCSV());
     }
  
     public void setUsers(ArrayList<ArrayList<String>> CSV) {
@@ -21,7 +21,9 @@ public class UserHandler {
                 String password = row.get(1);
                 String type = row.get(2);
                 switch (type){
-                    case "Type" -> {}
+                    case "Type" -> {
+                        System.out.println("Reading");
+                    }
                     case "Coach" -> users.add(new Coach(email, password));
                     case "Student" -> users.add(new Student(email, password));
                     case "Guest" -> users.add(new Guest(email, password));
@@ -35,11 +37,13 @@ public class UserHandler {
         }
     }
 
-    public void login() {
-
-    }
-
-    public void signup() {
-
+    public boolean isValid(String username, String password){
+        boolean isValid = false;
+        for (User user: users){
+            if (user.getEmail() == username && user.getPassword() == password) {
+                isValid = true;
+            }
+        }
+        return isValid;
     }
 }
