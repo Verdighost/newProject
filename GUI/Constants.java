@@ -5,4 +5,14 @@ public class Constants {
         public static final String LOGIN = "Login";
         public static final String HOME = "Home Page";
     }
+
+    public enum States {
+        IDLE,
+        LOGIN,
+        SIGNUP,
+        HOME,
+        ADD,
+        DISPLAY,
+        DELETE
+    }
 }
